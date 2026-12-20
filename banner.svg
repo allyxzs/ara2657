@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#221008"/><stop offset="1" stop-color="#fde68a"/></linearGradient></defs>
+<rect width="1200" height="300" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="130" fill="#fb923c" opacity="0.25"/><circle cx="120" cy="270" r="90" fill="#fb923c" opacity="0.2"/>
+<text x="70" y="150" font-size="110">🧱</text>
+<text x="230" y="130" font-family="sans-serif" font-size="54" font-weight="bold" fill="#ffffff">ARA 2657 · Earth Cartographer · Canyons</text>
+<text x="232" y="195" font-family="sans-serif" font-size="34" fill="#fb923c">Rivers writing their autobiography in stone, one layer at a time.</text>
+<text x="232" y="245" font-family="sans-serif" font-size="24" fill="#ffffff" opacity="0.85">ARA 26xx · Earth, Climate &amp; Landscapes · EN · PT · ES</text>
+</svg>
